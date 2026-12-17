@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Старий двір, кафе у Слобожанському</title>
+<meta name="description" content="Фірмовий борщ, вареники, більярд і двір з альтанками. Слобожанське, вул. Спортивна 15а, щодня 10:00–22:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ruslan+Display&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--bark:#1d100a;--plank:#4a2a1b;--tan:#e0b878;--paper:#f2e7cf;--ink:#33190e;--beet:#a92a1b;--cloth:#14402f}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font:400 18px/1.55 Literata,Georgia,serif;color:var(--paper);background:var(--bark)}
+img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--tan);outline-offset:3px}
+h1,h2{font-family:"Ruslan Display",Literata,serif;font-weight:400;line-height:1;color:var(--tan)}
+h2{font-size:clamp(38px,5vw,68px)}
+.in{width:min(1240px,100% - 48px);margin:auto}
+.wood{background:#3b2013 url(img/wood.jpg) center/1600px}
+.btn{display:inline-block;border:0;background:var(--beet);color:#fff5e4;padding:14px 26px;border-radius:4px;text-decoration:none;font-weight:600}
+.btn:hover{background:#c23625}.lnk{padding:14px 4px;display:inline-block;text-underline-offset:5px;text-decoration-color:var(--tan)}
+/* ворота */
+.hero{min-height:100svh;display:flex;flex-direction:column;overflow:hidden;position:relative;box-shadow:inset 0 -90px 90px -50px #120804}
+.top{display:flex;gap:30px;align-items:center;padding:22px 0;z-index:3}
+.top a{text-decoration:none}.top a:hover{text-decoration:underline;text-underline-offset:6px}.top .ph{margin-left:auto;font-weight:600}
+.hg{flex:1;display:grid;grid-template-columns:1fr minmax(0,520px);gap:120px;align-items:end}
+.ht{align-self:center;padding-bottom:40px;z-index:3;text-shadow:0 2px 10px #1a0b05}
+h1{font-size:clamp(70px,9.3vw,142px);line-height:.86;text-shadow:0 2px 0 #7d5226,0 5px 12px #120703}
+.ht p{max-width:29em;margin:30px 0 26px;font-size:20px}
+.gate{position:relative;height:min(78svh,740px);perspective:1500px;border:solid #24120a;border-width:26px 22px 0;box-shadow:0 0 0 2px #6a4128,0 -8px 30px #0009}
+.gate>img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.door{position:absolute;top:0;bottom:0;width:50%;background:#3b2013 url(img/wood.jpg) 0 0/1000px;border:2px solid #1a0c06;display:grid;place-items:center;font:170px/1 "Ruslan Display";color:var(--tan);text-shadow:0 3px 0 #7d5226;backface-visibility:visible;box-shadow:inset 0 0 50px #1a0a04}
+.door:before,.door:after{content:"";position:absolute;height:20px;left:0;right:22%;top:14%;background:#17100d;border-radius:0 12px 12px 0;box-shadow:0 2px 3px #0008}
+.door:after{top:auto;bottom:14%}.d2:before,.d2:after{left:22%;right:0;border-radius:12px 0 0 12px}
+.d1{left:0;transform-origin:0 50%;animation:o1 2.1s .7s cubic-bezier(.6,.02,.2,1) both}.d2{right:0;transform-origin:100% 50%;animation:o2 2.1s .7s cubic-bezier(.6,.02,.2,1) both}
+@keyframes o1{to{transform:rotateY(-113deg);color:#0000;text-shadow:none}}@keyframes o2{to{transform:rotateY(113deg);color:#0000;text-shadow:none}}
+/* борщ */
+.bor{padding:110px 0}.bg{display:grid;grid-template-columns:minmax(0,600px) 1fr;gap:70px;align-items:center}
+.pic{position:relative}.pic img{width:100%;border-radius:4px}
+.pt{position:absolute;width:44px;height:44px;margin:-22px;border-radius:50%;border:2px solid #fff5e4;background:#1d100a66;padding:0}
+.pt:after{content:"";position:absolute;inset:12px;border-radius:50%;background:#fff5e4}
+.pt[aria-pressed=true]{background:var(--beet);transform:scale(1.2)}.pt{transition:transform .2s,background .2s}
+.bor h2{margin-bottom:22px}.parts{list-style:none;padding:0;margin:26px 0 30px;border-top:1px solid #5b3a27}
+.parts button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #5b3a27;padding:13px 0;font-weight:600}
+.parts button:hover{color:var(--tan)}.parts span{display:block;font-weight:400;max-height:0;overflow:hidden;opacity:0;transition:max-height .3s,opacity .3s}
+.parts [aria-pressed=true]{color:var(--tan)}.parts [aria-pressed=true] span{max-height:90px;opacity:1;color:var(--paper)}
+/* меню */
+.men{padding:100px 0}.sheet{background:var(--paper);color:var(--ink);padding:clamp(26px,5vw,70px);box-shadow:0 20px 50px #0008;position:relative}
+.sheet:before,.sheet:after{content:"";position:absolute;top:18px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b9a38c,#3a2a20 70%)}.sheet:before{left:18px}.sheet:after{right:18px}
+.sheet h2{color:var(--ink)}.sheet>p{max-width:38em;margin:16px 0 34px}
+.cols{columns:2;column-gap:70px}.cat{break-inside:avoid;margin-bottom:36px}.cat h3{font:400 30px/1.1 "Ruslan Display";color:var(--beet);margin-bottom:8px}
+.dish{display:grid;grid-template-columns:1fr auto auto;gap:4px 16px;align-items:center;padding:10px 0;border-bottom:1px solid #cdb995}
+.dish b{font-weight:600}.dish small{display:block;font-size:15px;line-height:1.4;color:#6b4a37}.dish i{font-style:normal;white-space:nowrap}
+.q{display:flex;align-items:center;gap:6px}.q button{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--ink);background:none;font-size:20px;line-height:1}
+.q button:hover{background:var(--ink);color:var(--paper)}.q output{min-width:18px;text-align:center;font-weight:600}.q:not(.on) .mi,.q:not(.on) output{display:none}.sheet :focus-visible{outline-color:var(--beet)}
+/* більярд */
+.bil{background:var(--cloth);padding:100px 0;background-image:radial-gradient(ellipse at 50% 0,#1f5c44,transparent 70%)}
+.blg{display:grid;grid-template-columns:1fr minmax(0,400px);gap:70px;align-items:center}.bil p{max-width:34em;margin:18px 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1.5px solid #ffffff55;background:none;border-radius:4px;padding:9px 15px}.chips button:hover{border-color:var(--tan)}
+.chips [aria-pressed=true]{background:var(--tan);border-color:var(--tan);color:var(--ink);font-weight:600}
+.balls{display:grid;grid-template-columns:repeat(6,78px);gap:16px;margin:32px 0 26px}
+.ball{width:100%;aspect-ratio:1;border:0;border-radius:50%;padding:0;display:grid;place-items:center;background:radial-gradient(circle at 34% 26%,#fff9,transparent 32%),radial-gradient(circle at 60% 70%,transparent 45%,#0007),var(--c);box-shadow:0 9px 9px -3px #0007;transition:transform .25s}
+.ball.st{background:radial-gradient(circle at 34% 26%,#fff9,transparent 32%),radial-gradient(circle at 60% 70%,transparent 45%,#0007),linear-gradient(#f5ecd8 22%,var(--c) 22% 78%,#f5ecd8 78%)}
+.ball span{width:52%;aspect-ratio:1;border-radius:50%;background:#fbf5e6;color:#1d100a;display:grid;place-items:center;font-weight:600;font-size:18px}
+.ball:hover:not(:disabled){transform:translateY(-4px)}.ball[aria-pressed=true]{outline:4px solid var(--tan);outline-offset:4px}.ball:disabled{opacity:.28;cursor:not-allowed}
+.sumb{min-height:56px;font-size:22px}.bil img{width:100%;border-radius:4px}
+/* двір */
+.yard{position:relative}.yard>img{width:100%;height:min(86vh,760px);object-fit:cover;object-position:50% 60%}
+.yt{background:var(--bark);padding:56px 0 100px}.yt .in{display:grid;grid-template-columns:1fr 1fr;gap:30px 70px;align-items:start}
+/* бронь */
+.bok{padding:100px 0}.bg2{display:grid;grid-template-columns:1fr 400px;gap:70px;align-items:start}
+fieldset{border:0;padding:0;margin:0 0 26px}legend,label{font-weight:600;margin-bottom:10px;padding:0;display:block}
+.bok{text-shadow:0 1px 6px #1a0b05}.bok input{width:100%;background:#1d100acc;border:1.5px solid #8d6747;border-radius:4px;padding:13px 15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.bok .chips button{background:#1d100a99;border-color:#8d6747}.bok .chips [aria-pressed=true]{background:var(--tan);text-shadow:none}
+.tick{background:var(--paper);color:var(--ink);padding:30px;text-shadow:none;box-shadow:0 16px 40px #0008;position:sticky;top:24px}.tick h3{font:400 32px/1 "Ruslan Display";margin-bottom:16px}
+.tick div.r{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid #cdb995}.tick .btn{width:100%;margin-top:20px}.tick small{display:block;margin-top:14px;line-height:1.45}
+.err{color:#ffb9a0;font-weight:600;min-height:28px;margin-top:8px}
+footer{padding:64px 0 90px;background:var(--bark)}footer .in{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}footer strong{font:400 44px/1 "Ruslan Display";color:var(--tan)}footer a{text-underline-offset:4px}
+@media(max-width:900px){body{font-size:17px}.in{width:calc(100% - 36px)}.top nav{display:none}.hg,.bg,.blg,.bg2,.yt .in,footer .in{grid-template-columns:minmax(0,1fr);gap:34px}
+.ht{padding:14px 0 0}h1{font-size:20vw}.gate{margin:0 22px}.ht p{margin:20px 0 14px;font-size:18px}.gate{height:118vw;border-width:18px 14px 0}.door{font-size:27vw;background-size:700px}.cols{columns:1}.bor,.men,.bil,.bok{padding:66px 0}
+.balls{grid-template-columns:repeat(4,1fr);gap:14px}.tick{position:static}.two{grid-template-columns:1fr}.yard>img{height:70vw}.q button{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.door{animation-duration:.01s;animation-delay:0s}*{transition:none!important}}
+</style></head><body>
+<header class="hero wood"><div class="in top"><nav style="display:contents"><a class="nv" href="#menu">Меню</a><a class="nv" href="#bil">Більярд</a><a class="nv" href="#yard">Двір</a></nav><a class="ph" href="tel:+380662927687">066 292 76 87</a></div>
+<div class="in hg"><div class="ht"><h1>Старий<br>двір</h1><p>Борщ з копченою грушею, вареники в дерев’яних ночвах і більярд нагорі. Слобожанське, вул. Спортивна 15а, щодня з 10:00 до 22:00.</p><a class="btn" href="#book">Забронювати стіл</a> &nbsp; <a class="lnk" href="#menu">Обрати страви</a></div>
+<div class="gate"><img src="img/varenyky.jpg" alt="Вареники зі сметаною в дерев’яних ночвах, за ними зелений двір"><div class="door d1" aria-hidden="true">С</div><div class="door d2" aria-hidden="true">Д</div></div></div></header>
+<main>
+<section class="bor"><div class="in bg"><div class="pic"><img src="img/borsch.jpg" alt="Борщ у глиняній мисці на дошці з пампушкою, салом і часником" loading="lazy"><div id="pts"></div></div>
+<div><h2>Фірмовий стародвірський борщ</h2><p>Приходить на дошці з усім, що до нього треба. Натисніть на фото, щоб роздивитися.</p><ul class="parts" id="parts"></ul><button class="btn" id="addB">Додати борщ до столу</button></div></div></section>
+<section class="men wood" id="menu"><div class="in sheet"><h2>Меню</h2><p>Оберіть страви заздалегідь, і ми приготуємо їх до вашого приходу. Суші замовляйте окремо: <a href="tel:+380686900808">068 690 08 08</a>.</p><div class="cols" id="cols"></div><small>Ціни зі знаком ≈ у цьому демо орієнтовні.</small></div></section>
+<section class="bil" id="bil"><div class="in blg"><div><h2>Більярд у верхній залі</h2><p>Година коштує 250 ₴. Кожна куля це година початку: оберіть одну або кілька поспіль.</p><div class="chips" data-days></div><div class="balls" id="balls"></div><div class="sumb" id="bsum" aria-live="polite"></div></div><img src="img/billiard.jpg" alt="Більярдний стіл під плетеними лампами у верхній залі" loading="lazy"></div></section>
+<section id="yard" class="yard"><img src="img/yard.jpg" alt="Двір кафе ввечері: альтанки з теплим світлом" loading="lazy"><div class="yt"><div class="in"><h2>Двір для вашого свята</h2><div><p>Тут гуляють весілля, дні народження і корпоративи. Розкажіть телефоном, скільки буде гостей і коли, а меню складемо разом.</p><br><a class="btn" href="tel:+380662927687">Подзвонити 066 292 76 87</a></div></div></div></section>
+<section class="bok wood" id="book"><div class="in"><h2 style="margin-bottom:40px">Стіл чекатиме накритим</h2><form class="bg2" id="f" novalidate><div>
+<fieldset><legend>Де сядете</legend><div class="chips" id="pl"></div></fieldset><fieldset><legend>День</legend><div class="chips" data-days></div></fieldset><fieldset><legend>Час</legend><div class="chips" id="tm"></div></fieldset><fieldset><legend>Скільки вас</legend><div class="chips" id="gs"></div></fieldset>
+<div class="two"><label>Ім’я<input id="nm" autocomplete="name"></label><label>Телефон<input id="tel" type="tel" autocomplete="tel" placeholder="0XX XXX XX XX"></label></div><div class="err" id="err" role="alert"></div></div>
+<aside class="tick" id="tick"></aside></form></div></section></main>
+<footer><div class="in"><div><strong>Старий двір</strong></div><p>Слобожанське, вул. Спортивна 15а, біля училища<br>Щодня 10:00–22:00<br><a href="https://maps.app.goo.gl/rbLeven6KqdGo4BE8">Показати на карті</a></p><p><a href="tel:+380662927687">066 292 76 87</a>, кафе<br><a href="tel:+380686900808">068 690 08 08</a>, суші<br><a href="https://www.instagram.com/star_dvir/">Instagram</a></p></div></footer>
+<script src="menu.js"></script><script>
+const $=s=>document.querySelector(s),D=SD.days(10),S={cart:{},day:D[0].id,time:null,place:'Зал',g:2,h:[],done:null};
+if(!SD.slots(S.day).length)S.day=D[1].id;
+const P=[['Борщ',30,36,'З копченою грушею, вишнею та приправою, яку робимо самі.'],['Сметана',64,33,'У глиняному горнятку, кладіть скільки любите.'],['Маринована цибуля',84,37,'Кислинка до борщу й до сала.'],['Часникова пампушка',71,52,'З кропом. Можна замовити ще.'],['Часник',27,61,'Зубчиками, до сала.'],['Сало',72,69,'Нарізане скибками, з м’ясним прошарком.']];
+$('#pts').innerHTML=P.map((p,i)=>`<button class="pt" data-p="${i}" style="left:${p[1]}%;top:${p[2]}%" aria-label="${p[0]}"></button>`).join('');
+$('#parts').innerHTML=P.map((p,i)=>`<li><button data-p="${i}">${p[0]}<span>${p[3]}</span></button></li>`).join('');
+const part=i=>document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==i));part(0);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)part(b.dataset.p)});
+let n=0;$('#cols').innerHTML=MENU.map(g=>`<div class="cat"><h3>${g[0]}</h3>${g[1].map(i=>{const k=n++;return`<div class="dish"><div><b>${i[0]}</b>${i[3]?`<small>${i[3]}</small>`:''}</div><i>${SD.price(i)}</i><div class="q" data-k="${k}"><button class="mi" aria-label="Прибрати: ${i[0]}">−</button><output></output><button class="pl" aria-label="Додати: ${i[0]}">+</button></div></div>`}).join('')}</div>`).join('');
+const add=(k,d)=>{S.done=null;S.cart[k]=Math.min(20,(S.cart[k]||0)+d);if(S.cart[k]<1)delete S.cart[k];draw()};
+$('#cols').onclick=e=>{const b=e.target.closest('button');if(b)add(b.parentNode.dataset.k,b.className=='pl'?1:-1)};
+$('#addB').onclick=()=>add(0,1);
+const BC=['#1f4fa0','#b3271e','#5b2f86','#d8701d','#1c7a45','#7a1f22','#e0a91c','#1f4fa0','#b3271e','#5b2f86','#d8701d','#1c1c1c'];
+const free=h=>S.day!==SD.now().d||h*60>SD.now().m;
+$('#balls').onclick=e=>{const b=e.target.closest('.ball');if(!b)return;const h=+b.dataset.h,a=S.h;S.done=null;
+ if(a.includes(h))S.h=h==a[0]?a.slice(1):a.filter(x=>x<h);else if(!a.length||h==a[0]-1||h==a.at(-1)+1)S.h=[...a,h].sort((x,y)=>x-y);else S.h=[h];draw()};
+const chips=(el,a,cur,fn)=>{el.innerHTML=a.map(x=>`<button type="button" aria-pressed="${x[0]==cur}" data-v="${x[0]}">${x[1]}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;S.done=null;fn(b.dataset.v);draw();el.querySelector(`[data-v="${b.dataset.v}"]`)?.focus({preventScroll:true})}};
+function draw(){
+ document.querySelectorAll('.q').forEach(q=>{const c=S.cart[q.dataset.k]||0;q.classList.toggle('on',c>0);q.querySelector('output').textContent=c||''});
+ $('#addB').textContent=S.cart[0]?`Борщ додано: ${S.cart[0]}. Ще один?`:'Додати борщ до столу';
+ S.h=S.h.filter(free);const sl=SD.slots(S.day);if(!sl.includes(S.time))S.time=null;
+ document.querySelectorAll('[data-days]').forEach(el=>chips(el,D.filter(d=>SD.slots(d.id).length).slice(0,7).map(d=>[d.id,d.label]),S.day,v=>S.day=v));
+ const foc=document.activeElement?.dataset?.h;
+ $('#balls').innerHTML=BC.map((c,i)=>`<button class="ball ${i<6?'st':''}" style="--c:${c}" data-h="${i+10}" aria-label="${i+10}:00" aria-pressed="${S.h.includes(i+10)}" ${free(i+10)?'':'disabled'}><span>${i+10}</span></button>`).join('');if(foc)$(`[data-h="${foc}"]`)?.focus({preventScroll:true});
+ const bt=S.h.length?`${S.h[0]}:00–${S.h.at(-1)+1}:00`:'';
+ $('#bsum').innerHTML=S.h.length?`${bt}, разом <b>${SD.uah(S.h.length*250)}</b>. <a href="#book" style="white-space:nowrap">До бронювання</a>`:'Оберіть кулю з годиною початку.';
+ chips($('#pl'),['Зал','Альтанка у дворі'].map(x=>[x,x]),S.place,v=>S.place=v);chips($('#tm'),sl.map(x=>[x,x]),S.time,v=>S.time=v);chips($('#gs'),[1,2,3,4,5,6,7,8].map(x=>[x,x==8?'8 і більше':x]),S.g,v=>S.g=+v);
+ const day=D.find(d=>d.id==S.day).full,ks=Object.keys(S.cart),t=SD.sum(S.cart);let h;
+ const rows=`<div class="r"><span>${S.place}, ${S.g==8?'8 і більше гостей':S.g+' '+SD.plural(S.g,'гість','гості','гостей')}</span></div><div class="r"><span>${day}</span><b>${S.time||'оберіть час'}</b></div>${S.h.length?`<div class="r"><span>Більярд ${bt}</span><b>${SD.uah(S.h.length*250)}</b></div>`:''}${ks.map(k=>`<div class="r"><span>${ITEMS[k][0]}${S.cart[k]>1?' × '+S.cart[k]:''}</span><b>${SD.price([0,ITEMS[k][1]*S.cart[k],ITEMS[k][2]])}</b></div>`).join('')}${ks.length||S.h.length?`<div class="r"><span>Разом</span><b>${(t.txt[0]=='≈'?'≈ ':'')+SD.uah(t.s+S.h.length*250)}</b></div>`:''}`;
+ $('#tick').innerHTML=S.done?`<h3>Заявка ${S.done}</h3>${rows}<small>Це демо, заявку нікуди не надіслано. У робочій версії вона одразу прийде вам у Telegram, а гість отримає підтвердження.</small><button type="button" class="btn" id="edit">Змінити</button>`:`<h3>Ваш стіл</h3>${rows}<button class="btn">Забронювати</button><small>${ks.length?'Страви подамо на обраний час.':'Додайте страви з меню, і не доведеться чекати на кухню.'}</small>`;
+ if(S.done)$('#edit').onclick=()=>{S.done=null;draw()};
+}
+$('#f').onsubmit=e=>{e.preventDefault();const er=!S.time?'Оберіть час.':!$('#nm').value.trim()?'Напишіть ім’я.':!SD.phone($('#tel').value)?'Перевірте телефон: потрібно 10 цифр, наприклад 066 123 45 67.':'';$('#err').textContent=er;if(er){(!S.time?$('#tm button'):!$('#nm').value.trim()?$('#nm'):$('#tel'))?.focus();return}S.done=SD.code();draw();$('#tick').scrollIntoView({block:'center'})};
+draw();
+</script></body></html>
